@@ -26,7 +26,7 @@ describe("Backend API Tests", () => {
   it("GET / should return correct version", async () => {
     const response = await request(app).get("/");
 
-    assert.equal(response.body.version, "1.0.0");
+    assert.equal(response.body.version, "2.0.0");
   });
 
   it("GET /health should return healthy status", async () => {

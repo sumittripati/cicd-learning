@@ -10,7 +10,7 @@ app.use(express.json());
 app.get("/", (req: Request, res: Response) => {
   res.status(200).json({
     message: "CI/CD Learning Backend",
-    version: "1.0.0"
+    version: "2.0.0"
   });
 });
 
