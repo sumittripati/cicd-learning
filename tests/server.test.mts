@@ -8,13 +8,13 @@ const { default: app } = await import("../src/server.ts");
 
 describe("Backend API Tests", () => {
 
-  it("GET / should return status 200", async () => {
+  it("GET / should return status 200.", async () => {
     const response = await request(app).get("/");
 
     assert.equal(response.status, 200);
   });
 
-  it("GET / should return correct message", async () => {
+  it("GET / should return correct message.", async () => {
     const response = await request(app).get("/");
 
     assert.equal(
